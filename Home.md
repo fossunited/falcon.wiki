@@ -42,6 +42,16 @@ Options:
 - convert all pre elements into livecode
 - convert all textareas into livecode
 
+
+## Demos
+
+It would be good to make the following demos.
+
+- hello world
+- run tests against some code
+- terminal in a browser
+- draw a circle at the location of mouse 
+
 ## Protocol
 
 Simple execution:
